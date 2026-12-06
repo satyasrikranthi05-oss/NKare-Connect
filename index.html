@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        .signup-btn {
+            background-color: #f25f00;
+            color: white;
+            border: none;
+        }
+
+        .signup-btn:hover {
+            background-color: #d94f00;
+            color: white;
+        }
+
+        .dropdown i {
+            color: #f25f00;
+        }
+
+        .nav-item:hover,
+        .nav-item:active {
+            color: orangered;
+            text-decoration: underline;
+        }
+
+        .container a {
+            text-decoration: none;
+            text-align: center;
+            color: black;
+        }
+
+        .fa-handshake,
+        .fa-file-pen {
+            color: #f5f3f2;
+            background-color: #ef6e05;
+            padding: 12px;
+            border-radius: 50%;
+            width: 45%;
+            height: 35%;
+        }
+
+        .fa-circle-check {
+            color: #f5f3f2;
+            background-color: #43950c;
+            padding: 12px;
+            border-radius: 50%;
+            width: 45%;
+            height: 35%;
+        }
+
+        .fa-user-check {
+            color: #f5f3f2;
+            background-color: #d8a005;
+            padding: 12px;
+            border-radius: 50%;
+            width: 45%;
+            height: 35%;
+        }
+
+        .image-container {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 35% 15% 35% 15% / 20% 45% 20% 45%;
+            background-color: #db5e17;
+            padding: 5px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: inherit;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+        <div class="container d-flex align-items-center justify-content-evenly gap-2">
+            <i class="fs-1 fa-solid fa-hand-holding-heart"></i>
+            <a class="navbar-brand" href="#">
+                <b>CARE</b><span style="color: #de5d12;"><b>CONNECT</b></span>
+                <p class="mb-0" style="font-size: 12px;">See a Need, Connect Help, Change a Life</p>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+            <div class="dropdown">
+                <button class="btn btn-white dropdown-toggle border" type="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                    <i class="fa-solid fa-location-dot"></i> Andhra Pradesh
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Andhra Pradesh</a></li>
+                    <li><a class="dropdown-item" href="#">Arunachal Pradesh</a></li>
+                    <li><a class="dropdown-item" href="#">Assam</a></li>
+                    <li><a class="dropdown-item" href="#">Bihar</a></li>
+                    <li><a class="dropdown-item" href="#">Chhattisgarh</a></li>
+                    <li><a class="dropdown-item" href="#">Goa</a></li>
+                    <li><a class="dropdown-item" href="#">Gujarat</a></li>
+                    <li><a class="dropdown-item" href="#">Haryana</a></li>
+                    <li><a class="dropdown-item" href="#">Himachal Pradesh</a></li>
+                    <li><a class="dropdown-item" href="#">Jharkhand</a></li>
+                    <li><a class="dropdown-item" href="#">Karnataka</a></li>
+                    <li><a class="dropdown-item" href="#">Kerala</a></li>
+                    <li><a class="dropdown-item" href="#">Madhya Pradesh</a></li>
+                    <li><a class="dropdown-item" href="#">Maharashtra</a></li>
+                    <li><a class="dropdown-item" href="#">Manipur</a></li>
+                    <li><a class="dropdown-item" href="#">Meghalaya</a></li>
+                    <li><a class="dropdown-item" href="#">Mizoram</a></li>
+                    <li><a class="dropdown-item" href="#">Nagaland</a></li>
+                    <li><a class="dropdown-item" href="#">Odisha</a></li>
+                    <li><a class="dropdown-item" href="#">Punjab</a></li>
+                    <li><a class="dropdown-item" href="#">Rajasthan</a></li>
+                    <li><a class="dropdown-item" href="#">Sikkim</a></li>
+                    <li><a class="dropdown-item" href="#">Tamil Nadu</a></li>
+                    <li><a class="dropdown-item" href="#">Telangana</a></li>
+                    <li><a class="dropdown-item" href="#">Tripura</a></li>
+                    <li><a class="dropdown-item" href="#">Uttar Pradesh</a></li>
+                    <li><a class="dropdown-item" href="#">Uttarakhand</a></li>
+                    <li><a class="dropdown-item" href="#">West Bengal</a></li>
+                </ul>
+            </div>
+
+            <div class="collapse navbar-collapse d-flex align-items-center gap-3" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-2">
+                    <li class="nav-item ">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">How it Works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">NGOs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Volunteer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Impact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-dark p-2 me-2" type="submit">Login</button>
+                <button class="btn signup-btn p-2" type="submit">Sign Up</button>
+            </div>
+
+        </div>
+    </nav>
+    <div class="container pb-3 pt-4 rounded" style="background-color: #f3eeeb;">
+        <div class="card,bg-warning-subtle" style="max-width: 100%;">
+            <div class="row g-0">
+
+                <div class="col-md-6 ps-3">
+                    <div class="card-body pt-2">
+                        <div class="icons d-flex p-2 border rounded pt-2" style="width: 350px;">
+                            <i class="fa-solid fa-heart fs-3" style="color: #ea6417;"></i>
+                            <h5 class="card-title">A Community Support Platform</h5>
+
+                        </div>
+
+                        <h1 class="card-text fw-bold"><b>Turn a Need into <br>
+                                <span class="text-center fw-bold " style="color: #de5d12;">Real Help</b> </span> </h1>
+                        <p class="card-text"><small class="text-body-secondary">Report people who need food, shelter,
+                                clothing, medical <br /> care or other support. We can connect your reports with <br />
+                                verified NGOs and volunteers.</small></p>
+                        <div class=" d-flex gap-3">
+                            <button class="px-2 py-2 border-0 rounded" style="background-color: #de5d12;">
+
+                                <a href="" class="text-white text-decoration-none">
+                                    <i class="fa-solid fa-circle-plus"></i>
+                                    <b>Report a Need</b>
+                                </a>
+
+                            </button>
+                            <button class="px-2 py-2 border-1 rounded" style="background-color: #e8e3e0e7;"
+                                style="background-color: #f9f9f9e3; border-radius: 5px; border: 4px;">
+                                <a href="" class="text-dark text-decoration-none">
+                                    <i class="fa-solid fa-users"></i>
+                                    <b>Become a Volunteer</b> </a>
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="image-container">
+                        <img src="./Kindness Shared in Sunshine.png" class="img-fluid hero-image"
+                            alt="Volunteer helping an elderly person">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col d-flex justify-content-start">
+                <h4 class="fw-bold pt-2">Request Help or Support</h4>
+            </div>
+            <div class="col d-flex justify-content-end">
+                <a href="#" style="text-decoration: none;"><b>
+                        <span style="color: #d94f00;">View All Categories</span> </b>
+                    <i class="fa-solid fa-arrow-right-long" style="color: #d94f00;"></i>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="row gap-3">
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-bowl-rice fs-2 p-2" style="color: #f25f00;"></i> <br />
+                    <b class="fs-5">Food</b><br />
+                    <p class="fs-5">Assistance</p>
+                </a>
+            </div>
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-house-chimney fs-2 p-2" style="color: blueviolet;"></i> <br />
+                    <b class="fs-5">Shelter</b><br />
+                    <p class="fs-5">Support</p>
+                </a>
+            </div>
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-shirt fs-2 p-2" style="color:rgb(20, 221, 20);"></i> <br />
+                    <b class="fs-5">Clothing</b> <br />
+                    <p class="fs-5">Donation</p>
+                </a>
+
+            </div>
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-briefcase-medical fs-2 p-2" style="color: #d94f00;"></i> <br />
+                    <b class="fs-5">Medical</b> <br />
+                    <p class="fs-5">Assistance</p>
+                </a>
+            </div>
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-person-walking-with-cane fs-2 p-2" style="color: #42ccc9;"></i> <br />
+                    <b class="fs-5">Elderly</b> <br />
+                    <p class="fs-5">Care</p>
+                </a>
+            </div>
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-baby fs-2 p-2" style="color: #cf9c7e;"></i> <br />
+                    <b class="fs-5">Child</b> <br />
+                    <p class="fs-5">Support</p>
+                </a>
+            </div>
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-wheelchair fs-2 p-2" style="color: blueviolet;"></i> <br />
+                    <b class="fs-5">Disability</b> <br />
+                    <p class="fs-5">Support</p>
+                </a>
+            </div>
+            <div class="col text-center border rounded">
+                <a href=""><i class="fa-solid fa-ellipsis fs-2 p-2"></i> <br />
+                    <b class="fs-5">Other</b> <br />
+                    <p class="fs-5">Needs</p>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <div class="container">
+        <div class="row text-center">
+            <h2 class="fw-bold text-center pt-3"><b>How <span style="color: #db5e17;">HELP BRIDGE</span> Works</h2></b>
+            <div class="col">
+                <i class="fa-solid fa-file-pen fs-1 text-center"></i>
+                <h5><b>1.Report</h5></b>
+                <p>Share details about someone who needs help</p>
+            </div>
+            <div class="col"> <span style="color: #db5e17;">
+                    -------------<i class="fa-solid fa-arrow-right-long"></i></span>
+            </div>
+            <div class="col">
+                <i class="fa-solid fa-user-check fs-1 text-center"></i>
+                <h5><b> 2.Verify </b></h5>
+                <p>Our team verifies the request for authenticity</p>
+
+            </div>
+            <div class="col"> <span style="color: #db5e17;">
+                    -------------<i class="fa-solid fa-arrow-right-long"></i></span>
+            </div>
+            <div class="col">
+                <i class="fa-regular fa-handshake fs-1 text-center"></i>
+                <h5><b> 3.Connect</b></h5>
+                <p>We link the case with suitable NGOs and volunteers</p>
+
+            </div>
+            <div class="col text-center"> <span style="color: #db5e17;">
+                    -------------<i class="fa-solid fa-arrow-right-long"></i></span>
+            </div>
+            <div class="col">
+                <i class="fa-solid fa-circle-check fs-1 text-center"></i>
+                <h5><b> 4.Track</b></h5>
+                <p>Follow the assistance progress until it's successfully resolved.</p>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
