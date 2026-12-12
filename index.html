@@ -12,204 +12,18 @@
             overflow-x: hidden;
         }
 
+        .brand-color {
+            color: #ee760c;
+        }
+
         .signup-btn {
             background-color: #f25f00;
             color: white;
-            border: none;
         }
 
         .signup-btn:hover {
             background-color: #d94f00;
             color: white;
-        }
-
-        .nav-item:hover,
-        .nav-item:active {
-            color: orangered;
-            text-decoration: underline;
-        }
-
-        .container a {
-            text-decoration: none;
-            text-align: center;
-            color: black;
-        }
-
-        .image-container {
-            height: 500px;
-            border-radius: 45% 25% 35% 15% / 20% 45% 20% 45%;
-            background-color: #db5e17;
-            overflow: hidden;
-        }
-
-        .hero-image {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: inherit;
-            display: block;
-        }
-
-        .heart-design {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 20px;
-            padding-bottom: 0;
-            margin-bottom: 0;
-        }
-
-        .line {
-            height: 2px;
-            background-color: #e87519;
-            flex: 1;
-            max-width: 200px;
-        }
-
-        .heart {
-            font-size: 80px;
-            color: #e87519;
-            line-height: 1;
-        }
-
-        .category-card {
-            transition: 0.3s ease;
-        }
-
-        .category-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        .step-icon {
-            width: 65px;
-            height: 65px;
-            display: inline-flex;
-            justify-content: center;
-            align-items: center;
-            border-radius: 50%;
-            color: white;
-            background-color: #ef6e05;
-            font-size: 28px;
-        }
-
-        .verify-icon {
-            background-color: #d8a005;
-        }
-
-        .track-icon {
-            background-color: #43950c;
-        }
-
-        /* Tablet breakpoint */
-
-        @media (max-width: 991.98px) {
-
-            .image-container {
-                height: 400px;
-            }
-
-            .heart {
-                font-size: 60px;
-            }
-
-            .hero-title {
-                font-size: 48px !important;
-            }
-
-            .navbar-nav {
-                align-items: flex-start;
-            }
-
-            .navbar-collapse {
-                padding-top: 15px;
-            }
-        }
-
-        /* Mobile breakpoint */
-
-        @media (max-width: 767.98px) {
-
-            .image-container {
-                height: 350px;
-            }
-
-            .hero-title {
-                font-size: 40px !important;
-            }
-
-            .hero-subtitle {
-                font-size: 18px !important;
-            }
-
-            .heart {
-                font-size: 50px;
-            }
-
-            .heart-design {
-                gap: 10px;
-            }
-
-            .meaning-title {
-                font-size: 16px !important;
-            }
-
-            .hero-buttons {
-                justify-content: center;
-            }
-
-            .section-heading {
-                font-size: 24px !important;
-            }
-
-            .step-icon {
-                width: 55px;
-                height: 55px;
-                font-size: 23px;
-            }
-        }
-
-        /* Small mobile breakpoint */
-        @media (max-width: 575.98px) {
-            .image-container {
-                height: 280px;
-            }
-
-            .hero-title {
-                font-size: 32px !important;
-            }
-
-            .hero-subtitle {
-                font-size: 16px !important;
-            }
-
-            .heart {
-                font-size: 45px;
-            }
-
-            .line {
-                max-width: 100px;
-            }
-
-            .meaning-description {
-                font-size: 15px !important;
-            }
-
-            .category-card {
-                padding: 12px !important;
-            }
-
-            .category-card h5 {
-                font-size: 16px !important;
-            }
-
-            .category-card p {
-                font-size: 14px !important;
-            }
-
-            .steps-section {
-                padding: 20px 10px !important;
-            }
         }
     </style>
 </head>
@@ -217,265 +31,512 @@
 <body>
     <nav class="navbar navbar-expand-lg bg-light sticky-top shadow-sm">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
-                <i class="fs-1 fa-solid fa-hand-holding-heart"></i>
+            <a class="navbar-brand d-flex align-items-center gap-3 flex-shrink-0" href="#Home">
+                <i class="fa-solid fa-hand-holding-heart fs-1"></i>
                 <div>
                     <span class="fs-2 fw-bold">NKare</span>
-                    <span class="fs-2 fw-bold" style="color:#ee760c;">Connect</span>
-                    <p class="mb-0" style="font-size:12px;">See a Need, Connect Help, Change a Life</p>
+                    <span class="fs-2 fw-bold brand-color">Connect</span>
+                    <p class="mb-0 small">See a Need, Connect Help, Change a Life</p>
                 </div>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+
+            <button class="navbar-toggler ms-auto flex-shrink-0" type="button" data-bs-toggle="collapse"
                 data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <div class="ms-lg-auto d-lg-flex align-items-lg-center gap-3">
-                    <ul class="navbar-nav gap-lg-2">
-                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">How it Works</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">NGOs</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Volunteer</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Impact</a></li>
+
+                <div class="ms-lg-auto d-lg-flex flex-lg-nowrap align-items-lg-center gap-3">
+                    <ul class="navbar-nav flex-lg-row flex-nowrap gap-lg-2">
+
+                        <li class="nav-item">
+                            <a class="nav-link active text-nowrap" href="#Home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-nowrap" href="#works">How it Works</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-nowrap" href="#ngos">NGOs</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-nowrap" href="#volunteer">Volunteer</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-nowrap" href="#impact">Impact</a>
+                        </li>
+
                     </ul>
-                    <div class="dropdown my-2 my-lg-0">
-                        <select class="form-select">
-                            <option value="Andhra Pradesh">Andhra Pradesh</option>
-                            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
-                            <option value="Assam">Assam</option>
-                            <option value="Bihar">Bihar</option>
-                            <option value="Chhattisgarh">Chhattisgarh</option>
-                            <option value="Goa">Goa</option>
-                            <option value="Gujarat">Gujarat</option>
-                            <option value="Haryana">Haryana</option>
-                            <option value="Himachal Pradesh">Himachal Pradesh</option>
-                            <option value="Jharkhand">Jharkhand</option>
-                            <option value="Karnataka">Karnataka</option>
-                            <option value="Kerala">Kerala</option>
-                            <option value="Madhya Pradesh">Madhya Pradesh</option>
-                            <option value="Maharashtra">Maharashtra</option>
-                            <option value="Manipur">Manipur</option>
-                            <option value="Meghalaya">Meghalaya</option>
-                            <option value="Mizoram">Mizoram</option>
-                            <option value="Nagaland">Nagaland</option>
-                            <option value="Odisha">Odisha</option>
-                            <option value="Punjab">Punjab</option>
-                            <option value="Rajasthan">Rajasthan</option>
-                            <option value="Sikkim">Sikkim</option>
-                            <option value="Tamil Nadu">Tamil Nadu</option>
-                            <option value="Telangana">Telangana</option>
-                            <option value="Tripura">Tripura</option>
-                            <option value="Uttar Pradesh">Uttar Pradesh</option>
-                            <option value="Uttarakhand">Uttarakhand</option>
-                            <option value="West Bengal">West Bengal</option>
-                        </select>
+                    <select class="form-select w-auto my-2 my-lg-0">
+                        <option value="Andhra Pradesh" selected>Andhra Pradesh</option>
+                        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                        <option value="Assam">Assam</option>
+                        <option value="Bihar">Bihar</option>
+                        <option value="Chhattisgarh">Chhattisgarh</option>
+                        <option value="Goa">Goa</option>
+                        <option value="Gujarat">Gujarat</option>
+                        <option value="Haryana">Haryana</option>
+                        <option value="Himachal Pradesh">Himachal Pradesh</option>
+                        <option value="Jharkhand">Jharkhand</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Madhya Pradesh">Madhya Pradesh</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Manipur">Manipur</option>
+                        <option value="Meghalaya">Meghalaya</option>
+                        <option value="Mizoram">Mizoram</option>
+                        <option value="Nagaland">Nagaland</option>
+                        <option value="Odisha">Odisha</option>
+                        <option value="Punjab">Punjab</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Sikkim">Sikkim</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Tripura">Tripura</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Uttarakhand">Uttarakhand</option>
+                        <option value="West Bengal">West Bengal</option>
+                    </select>
+
+                    <div class="d-flex flex-nowrap gap-2 my-2 my-lg-0">
+
+                        <button class="btn btn-outline-dark text-nowrap">
+                            Login
+                        </button>
+
+                        <button class="btn signup-btn text-nowrap">
+                            Sign Up
+                        </button>
+
                     </div>
-                    <div class="d-flex gap-2 my-2 my-lg-0">
-                        <button class="btn btn-outline-dark">Login</button>
-                        <button class="btn signup-btn">Sign Up</button>
-                    </div>
+
                 </div>
             </div>
         </div>
     </nav>
-    <div class="container py-4">
+    <div class="container py-4" id="Home">
         <div class="row g-4 align-items-center rounded p-3" style="background-color:#f8ebe4c6;">
             <div class="col-12 col-lg-7">
                 <div class="card-body">
-                    <div class="heart-design">
-                        <div class="line"></div>
-                        <div class="heart">♡</div>
-                        <div class="line"></div>
+                    <div class="d-flex align-items-center justify-content-center gap-3">
+                        <div class="border-top border-2 flex-grow-1" style="border-color:#e87519 !important;"></div>
+                        <span class="display-1 brand-color">♡</span>
+                        <div class="border-top border-2 flex-grow-1" style="border-color:#e87519 !important;"></div>
                     </div>
-                    <h1 class="text-center fw-bold m-0 hero-title" style="font-size:70px;">
-                        Nexora<span style="color:#d94f00;">Klyntara</span>
+                    <h1 class="text-center fw-bold display-3">
+                        Nexora<span class="brand-color">Klyntara</span>
                     </h1>
-                    <p class="text-center fs-4 hero-subtitle">The power of connection, Kindness and humanity.</p>
+
+                    <p class="text-center fs-4">
+                        The power of connection, Kindness and humanity.
+                    </p>
+
                     <div class="text-center mt-4">
-                        <h3 class="fs-5 fw-bold text-white rounded d-inline-block px-3 py-2 meaning-title"
-                            style="background-color:#d94f00;">The Meaning Behind Our Name</h3>
+                        <h3 class="fs-5 fw-bold text-white rounded d-inline-block px-3 py-2"
+                            style="background-color:#d94f00;">
+                            The Meaning Behind Our Name
+                        </h3>
                     </div>
+
                     <div class="row row-cols-1 row-cols-sm-2 g-3">
 
                         <div class="col d-flex align-items-center gap-3 py-3">
 
-                            <i class="fa-solid fa-code-merge rounded-circle p-3 fs-1 d-inline-flex align-items-center justify-content-center" 
-                            style="background-color: #dec0a5; width: 75px; height: 75px;"></i>
-                            <p class="fs-5 border-end pe-3 m-0 meaning-description"
+                            <i class="fa-solid fa-code-merge rounded-circle p-3 fs-1 d-inline-flex align-items-center justify-content-center"
+                                style="background-color: #dec0a5; width: 75px; height: 75px;"></i>
+
+                            <p class="fs-5 border-end pe-3 m-0"
                                 style="border-color:#db5e17 !important; border-width:2px !important;">
+
                                 <span class="fs-3 fw-bold">Nexora</span>
-                                <br>Inspired by Nexus, representing connection and unity
+                                <br>
+                                Inspired by Nexus, representing connection and unity.
                             </p>
+
                         </div>
+
                         <div class="col d-flex align-items-center gap-3 py-3">
-                            <i class="fa-regular fa-heart rounded-circle p-3 fs-1 d-inline-flex align-items-center justify-content-center" 
-                            style="background-color: #dec0a5; width: 75px; height: 75px;">
+
+                            <i class="fa-regular fa-heart rounded-circle p-3 fs-1 d-inline-flex align-items-center justify-content-center"
+                                style="background-color: #dec0a5; width: 75px; height: 75px;">
                             </i>
-                            <p class="fs-5 m-0 meaning-description">
+
+                            <p class="fs-5 m-0">
                                 <span class="fs-3 fw-bold">Klyntara</span>
-                                <br>A unique name representing Kindness, care and humanity.
+                                <br>
+                                A unique name representing kindness, care and humanity.
                             </p>
+
                         </div>
 
                     </div>
+
                     <p class="text-center rounded-4 fs-5 px-2 py-2" style="background-color:#ecb392;">
+
                         <span class="fw-bold" style="color:#db5e17;">
                             <i class="fa-solid fa-star"></i>
                             Together, Nexora Klyntara
-                        </span>represents a connection built on kindness,
+                        </span>
+
+                        represents a connection built on kindness,
                         compassion and humanity, bringing people
                         together to make a difference.
+
                     </p>
-                    <div class="d-flex gap-3 p-2 flex-wrap hero-buttons">
-                        <button class="px-3 py-2 border-0 rounded" style="background-color:#de5d12;">
-                            <a href="#" class="text-white">
-                                <i class="fa-solid fa-circle-plus"></i>
-                                <b>Report a Need</b>
-                            </a></button>
-                        <button class="px-3 py-2 border-0 rounded" style="background-color:#e8e3e0;">
-                            <a href="#" class="text-dark">
-                                <i class="fa-solid fa-users"></i>
-                                <b>Become a Volunteer</b></a>
-                        </button>
+
+                    <div class="d-flex gap-3 p-2 flex-wrap justify-content-center justify-content-lg-start">
+
+                        <a href="#" class="btn text-white px-3 py-2" style="background-color:#de5d12;">
+
+                            <i class="fa-solid fa-circle-plus"></i>
+                            <b>Report a Need</b>
+                        </a>
+
+                        <a href="#" class="btn px-3 py-2" style="background-color:#e8e3e0;">
+
+                            <i class="fa-solid fa-users"></i>
+                            <b>Become a Volunteer</b>
+                        </a>
+
                     </div>
+
                 </div>
             </div>
             <div class="col-12 col-lg-5">
-                <div class="image-container w-100">
 
-                    <img src="./Kindness Shared in Sunshine.png" class="hero-image"
-                        alt="Volunteer helping an elderly person">
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active"></button>
+
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
+
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"></button>
+
+                    </div>
+
+                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active ratio ratio-4x3">
+                                <img src="./Kindness Shared in Sunshine.png"
+                                    class="w-100 h-100 object-fit-contain rounded-circle" alt="Community kindness">
+                            </div>
+
+                            <div class="carousel-item ratio ratio-4x3">
+                                <img src="./Eight-Panel NGO Support Collage.png"
+                                    class="w-100 h-100 object-fit-contain rounded-circle" alt="NGO support">
+                            </div>
+
+                            <div class="carousel-item ratio ratio-4x3">
+                                <img src="./Community Care Across India.png"
+                                    class="w-100 h-100 object-fit-contain rounded-circle" alt="Community care">
+                            </div>
+
+                            <div class="carousel-item ratio ratio-4x3">
+                                <img src="./Warm Blanket Donation Outreach.png"
+                                    class="w-100 h-100 object-fit-contain rounded-circle" alt="Blanket donation">
+                            </div>
+
+                            <div class="carousel-item ratio ratio-4x3">
+                                <img src="./Warmhearted Food Donation Outreach.png"
+                                    class="w-100 h-100 object-fit-contain rounded-circle" alt="Food donation">
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+
+                    </div>
 
                 </div>
             </div>
+
         </div>
     </div>
     <div class="container py-3">
+
         <div class="row align-items-center pt-4 pb-3">
+
             <div class="col">
-                <h4 class="fs-3 fw-bold m-0 section-heading">
-                    Request Help or Support</h4>
+                <h4 class="fs-3 fw-bold">
+                    Request Help or Support
+                </h4>
             </div>
+
             <div class="col-auto">
-                <a href="#" class="fw-bold text-decoration-none">
-                    <span style="color:#d94f00;">View All Categories</span>
-                    <i class="fa-solid fa-arrow-right-long ms-1" style="color:#d94f00;">
-                    </i></a>
+                <a href="#" class="fw-bold text-decoration-none" style="color:#d94f00;">
+
+                    View All Categories
+                    <i class="fa-solid fa-arrow-right-long ms-1"></i>
+
+                </a>
             </div>
+
         </div>
+
+
         <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 g-3">
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-bowl-rice fs-2 p-2" style="color:#f25f00;"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Food</h5>
+                <a href="./food.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-bowl-rice fs-2 p-2 text-warning"></i>
+                        <h5 class="fw-bold">Food</h5>
                         <p class="mb-0">Assistance</p>
                     </div>
                 </a>
             </div>
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-house-chimney fs-2 p-2" style="color:blueviolet;"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Shelter</h5>
+                <a href="./shelter.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-house-chimney fs-2 p-2 text-primary"></i>
+                        <h5 class="fw-bold">Shelter</h5>
                         <p class="mb-0">Support</p>
                     </div>
                 </a>
             </div>
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-shirt fs-2 p-2" style="color:rgb(20,221,20);"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Clothing</h5>
+                <a href="./clothing.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-shirt fs-2 p-2 text-success"></i>
+                        <h5 class="fw-bold">Clothing</h5>
                         <p class="mb-0">Donation</p>
                     </div>
                 </a>
             </div>
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-briefcase-medical fs-2 p-2" style="color:#d94f00;"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Medical</h5>
+                <a href="./medical.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-briefcase-medical fs-2 p-2 text-danger"></i>
+                        <h5 class="fw-bold">Medical</h5>
                         <p class="mb-0">Assistance</p>
                     </div>
                 </a>
             </div>
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-person-walking-with-cane fs-2 p-2" style="color:#42ccc9;"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Elderly</h5>
+                <a href="./elderly.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-person-walking-with-cane fs-2 p-2 text-info"></i>
+                        <h5 class="fw-bold">Elderly</h5>
                         <p class="mb-0">Care</p>
                     </div>
                 </a>
             </div>
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-baby fs-2 p-2" style="color:#cf9c7e;"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Child</h5>
+                <a href="./child.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-baby fs-2 p-2 text-warning"></i>
+                        <h5 class="fw-bold">Child</h5>
                         <p class="mb-0">Support</p>
                     </div>
                 </a>
             </div>
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-wheelchair fs-2 p-2" style="color:blueviolet;"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Disability</h5>
+                <a href="./disability.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-wheelchair fs-2 p-2 text-primary"></i>
+                        <h5 class="fw-bold">Disability</h5>
                         <p class="mb-0">Support</p>
                     </div>
                 </a>
             </div>
+
             <div class="col">
-                <a href="#" class="text-decoration-none text-dark">
-                    <div class="border rounded p-3 text-center h-100 category-card">
-                        <i class="fa-solid fa-ellipsis fs-2 p-2" style="color:#d94f00;"></i>
-                        <h5 class="fw-bold fs-5 mb-1">Other</h5>
-                        <p class="mb-0">Needs</p>
+                <a href="./animals.html" class="text-decoration-none text-dark">
+                    <div class="border rounded p-3 text-center h-100 shadow-sm">
+                        <i class="fa-solid fa-cat fs-2 p-2 text-dark"></i>
+                        <h5 class="fw-bold">Street Animals</h5>
+                        <p class="mb-0">Feeding</p>
                     </div>
                 </a>
             </div>
+
         </div>
     </div>
-    <div class="container py-4 rounded steps-section" style="background-color:#f8ebe4c6;">
+
+    <div class="container py-4 rounded" style="background-color:#f8ebe4c6;" id="works">
+
         <div class="row text-center align-items-center g-3">
-            <div class="col-12 mb-4">
-                <h2 class="fw-bold pt-3">How <span class="fs-1" style="color:#db5e17;">NKare Connect</span> Works</h2>
+
+            <div class="col-12">
+                <h2 class="fw-bold pt-3">
+                    How <span class="brand-color">NKare Connect</span> Works
+                </h2>
             </div>
+
             <div class="col-12 col-sm-6 col-lg">
-                <i class="fa-solid fa-file-pen step-icon"></i>
+                <i class="fa-solid fa-file-pen rounded-circle d-inline-flex align-items-center justify-content-center text-white fs-1"
+                    style="background-color:#ef6e05; width:70px; height:70px;"></i>
+
                 <h5 class="fw-bold mt-3">1. Report</h5>
                 <p>Share details about someone who needs help.</p>
             </div>
-            <div class="col-lg-auto d-none d-lg-block">
-                <i class="fa-solid fa-arrow-right-long fs-3" style="color:#db5e17;">
-                </i>
-            </div>
+
             <div class="col-12 col-sm-6 col-lg">
-                <i class="fa-solid fa-user-check step-icon verify-icon"></i>
+                <i class="fa-solid fa-user-check rounded-circle d-inline-flex align-items-center justify-content-center text-white fs-1"
+                    style="background-color:#d8a005; width:70px; height:70px;"></i>
+
                 <h5 class="fw-bold mt-3">2. Verify</h5>
                 <p>Our team verifies the request for authenticity.</p>
             </div>
-            <div class="col-lg-auto d-none d-lg-block">
-                <i class="fa-solid fa-arrow-right-long fs-3" style="color:#db5e17;">
-                </i>
-            </div>
+
             <div class="col-12 col-sm-6 col-lg">
-                <i class="fa-regular fa-handshake step-icon"></i>
+                <i class="fa-regular fa-handshake rounded-circle d-inline-flex align-items-center justify-content-center text-white fs-1"
+                    style="background-color:#ef6e05; width:70px; height:70px;"></i>
+
                 <h5 class="fw-bold mt-3">3. Connect</h5>
                 <p>We link the case with suitable NGOs and volunteers.</p>
             </div>
-            <div class="col-lg-auto d-none d-lg-block">
-                <i class="fa-solid fa-arrow-right-long fs-3" style="color:#db5e17;"></i>
-            </div>
+
             <div class="col-12 col-sm-6 col-lg">
-                <i class="fa-solid fa-circle-check step-icon track-icon;" style="background-color: #43950c"></i>
+                <i class="fa-solid fa-circle-check rounded-circle d-inline-flex align-items-center justify-content-center text-white fs-1"
+                    style="background-color:#43950c; width:70px; height:70px;"></i>
+
                 <h5 class="fw-bold mt-3">4. Track</h5>
-                <p>Follow the assistance progress until it's successfully resolved. </p>
+                <p>Follow the assistance progress until it's successfully resolved.</p>
             </div>
+
+
         </div>
     </div>
+    <footer>
+
+        <div class="container mt-0">
+
+            <div class="row">
+                <div class="col-12 text-center py-4 " style="background-color:#ded8d5;">
+
+                    <h3>Be Someone's reason to Smile ❤️</h3>
+
+                    <p>
+                        Together, we can turn compassion into action.
+                        Every helping hand matters.
+                    </p>
+
+                    <a href="#" class="btn text-white me-2" style="background-color:#db5e17;">
+                        Become a Volunteer
+                    </a>
+
+                    <a href="#" class="btn btn-outline-dark">
+                        Report a Need
+                    </a>
+
+                </div>
+            </div>
+
+
+            <div class="row text-white py-4" style="background-color:rgb(12,12,65);">
+
+                <div class="col-12">
+
+                    <h3>
+                        <i class="fa-solid fa-hand-holding-heart fs-2 pe-3"></i>
+                        NKare <span class="brand-color">Connect</span>
+                    </h3>
+
+                    <p>
+                        Connecting hearts, empowering communities
+                        and spreading kindness.
+                    </p>
+
+                    <hr>
+
+                </div>
+
+
+                <div class="col-12">
+
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+                        <div class="col">
+                            <h5>Quick Links</h5>
+
+                            <ul class="list-unstyled">
+                                <li><a href="#Home" class="text-white text-decoration-none">Home</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                                <li><a href="#works" class="text-white text-decoration-none">How it works</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">Our Impact</a></li>
+                            </ul>
+                        </div>
+
+
+                        <div class="col">
+                            <h5>Support</h5>
+
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">Help Center</a></li>
+                            </ul>
+                        </div>
+
+
+                        <div class="col">
+                            <h5>Get Involved</h5>
+
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-white text-decoration-none">Volunteer</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">For NGOs</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">Report a Need</a></li>
+                                <li><a href="#" class="text-white text-decoration-none">Partner with Us</a></li>
+                            </ul>
+                        </div>
+
+
+                        <div class="col">
+                            <h5>Follow Us</h5>
+
+                            <div class="d-flex gap-3">
+
+                                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                                    class="text-white">
+                                    <i class="fa-brands fa-facebook fs-3"></i>
+                                </a>
+
+                                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                                    class="text-white">
+                                    <i class="fa-brands fa-instagram fs-3"></i>
+                                </a>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>

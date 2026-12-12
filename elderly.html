@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Elderly Care | NKare Connect</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <style>
+        body {
+            background-color: bisque;
+        }
+
+        .form-container {
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .section-heading {
+            color: #ee760c;
+        }
+
+        .signup-btn,
+        .submit-btn {
+            background-color: #ee760c;
+            color: white;
+        }
+
+        .signup-btn:hover,
+        .submit-btn:hover {
+            background-color: #d96508;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <i class="fs-1 fa-solid fa-hand-holding-heart"></i>
+
+                <div>
+                    <span class="fs-2 fw-bold">NKare</span>
+                    <span class="fs-2 fw-bold" style="color:#ee760c;">Connect</span>
+
+                    <p class="mb-0" style="font-size:12px;">
+                        See a Need, Connect Help, Change a Life
+                    </p>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <div class="ms-lg-auto d-lg-flex align-items-lg-center gap-3">
+
+                    <ul class="navbar-nav gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">How it Works</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">NGOs</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Volunteer</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Impact</a>
+                        </li>
+                    </ul>
+
+                    <div class="my-2 my-lg-0">
+                        <select class="form-select">
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Kerala">Kerala</option>
+                        </select>
+                    </div>
+
+                    <div class="d-flex gap-2 my-2 my-lg-0">
+                        <button class="btn btn-outline-dark" type="button">
+                            Login
+                        </button>
+
+                        <button class="btn signup-btn" type="button">
+                            Sign Up
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Elderly Care Form -->
+    <div class="container bg-light rounded-3 px-4 pt-3 pb-4 form-container">
+
+        <h1 class="fs-3 fw-bold pt-3 pb-1">
+            Request Elderly Care Support
+        </h1>
+
+        <p class="text-muted">
+            Help senior citizens access companionship, daily assistance
+            and a safe, supportive environment.
+        </p>
+
+        <form>
+
+            <!-- Senior Citizen Details -->
+            <h4 class="section-heading mt-4 mb-3">
+                1. Senior Citizen Details
+            </h4>
+
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Full Name
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="fullName" placeholder="Enter full name" required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Age
+                    </label>
+
+                    <input type="number" class="form-control"
+                        name="age" min="60" max="120"
+                        placeholder="Enter age" required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Gender
+                    </label>
+
+                    <select class="form-select" name="gender">
+                        <option value="">Select gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                        <option>Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Contact Number
+                    </label>
+
+                    <input type="tel" class="form-control"
+                        name="contact" placeholder="Enter contact number">
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Request Submitted By
+                    </label>
+
+                    <select class="form-select" name="applicantType" required>
+                        <option value="">Select applicant</option>
+                        <option>Self</option>
+                        <option>Family Member</option>
+                        <option>Guardian</option>
+                        <option>Volunteer</option>
+                        <option>NGO Representative</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Type of Support -->
+            <h4 class="section-heading mt-4 mb-3">
+                2. Type of Elderly Support Needed
+            </h4>
+
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                            name="support[]" id="companionship"
+                            value="Companionship">
+
+                        <label class="form-check-label" for="companionship">
+                            Companionship and Social Interaction
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                            name="support[]" id="daily"
+                            value="Daily Assistance">
+
+                        <label class="form-check-label" for="daily">
+                            Daily Activity Assistance
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                            name="support[]" id="caregiver"
+                            value="Caregiver">
+
+                        <label class="form-check-label" for="caregiver">
+                            Caregiver Support
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                            name="support[]" id="mobility"
+                            value="Mobility Assistance">
+
+                        <label class="form-check-label" for="mobility">
+                            Mobility Assistance
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                            name="support[]" id="safety"
+                            value="Safety Monitoring">
+
+                        <label class="form-check-label" for="safety">
+                            Safety and Regular Check-ins
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                            name="support[]" id="recreation"
+                            value="Recreational Activities">
+
+                        <label class="form-check-label" for="recreation">
+                            Recreational Activities
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                            name="support[]" id="legal"
+                            value="Legal and Social Support">
+
+                        <label class="form-check-label" for="legal">
+                            Legal and Social Support
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Living Situation -->
+            <h4 class="section-heading mt-4 mb-3">
+                3. Current Living Situation
+            </h4>
+
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Living Arrangement
+                    </label>
+
+                    <select class="form-select" name="livingSituation" required>
+                        <option value="">Select living arrangement</option>
+                        <option>Living with Family</option>
+                        <option>Living Alone</option>
+                        <option>Living with Relatives</option>
+                        <option>Old Age Home</option>
+                        <option>Without Regular Support</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Family Support Available?
+                    </label>
+
+                    <select class="form-select" name="familySupport">
+                        <option value="">Select option</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                        <option>Limited Support</option>
+                        <option>Not Sure</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Assistance Frequency
+                    </label>
+
+                    <select class="form-select" name="frequency">
+                        <option value="">Select frequency</option>
+                        <option>Daily</option>
+                        <option>Several Times a Week</option>
+                        <option>Weekly</option>
+                        <option>Occasionally</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Location Details -->
+            <h4 class="section-heading mt-4 mb-3">
+                4. Location Details
+            </h4>
+
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        State
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="state" placeholder="Enter state" required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        District / City
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="city" placeholder="Enter district or city"
+                        required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Nearby Landmark
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="landmark" placeholder="Enter nearby landmark">
+                </div>
+
+            </div>
+
+            <!-- Consent -->
+            <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox"
+                    name="consent" id="consent" required>
+
+                <label class="form-check-label" for="consent">
+                    I confirm that the information provided is accurate
+                    and consent to its use for elderly care assistance.
+                </label>
+            </div>
+
+            <!-- Submit -->
+            <div class="text-center">
+                <button type="submit" class="btn submit-btn fw-bold px-4">
+                    Submit Request
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

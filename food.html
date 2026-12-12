@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Food Assistance | NKare Connect</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <style>
+        body {
+            background-color: bisque;
+        }
+
+        .signup-btn {
+            background-color: #ee760c;
+            color: white;
+        }
+
+        .signup-btn:hover {
+            background-color: #d96508;
+            color: white;
+        }
+
+        .form-container {
+            margin-top: 25px;
+            margin-bottom: 30px;
+        }
+
+        .section-heading {
+            color: #ee760c;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <i class="fs-1 fa-solid fa-hand-holding-heart"></i>
+
+                <div>
+                    <span class="fs-2 fw-bold">NKare</span>
+                    <span class="fs-2 fw-bold" style="color:#ee760c;">Connect</span>
+                    <p class="mb-0" style="font-size:12px;">
+                        See a Need, Connect Help, Change a Life
+                    </p>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <div class="ms-lg-auto d-lg-flex align-items-lg-center gap-3">
+
+                    <ul class="navbar-nav gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">How it Works</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">NGOs</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Volunteer</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Impact</a>
+                        </li>
+                    </ul>
+
+                    <div class="my-2 my-lg-0">
+                        <select class="form-select">
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                            <option value="Assam">Assam</option>
+                            <option value="Bihar">Bihar</option>
+                            <option value="Chhattisgarh">Chhattisgarh</option>
+                            <option value="Goa">Goa</option>
+                            <option value="Gujarat">Gujarat</option>
+                            <option value="Haryana">Haryana</option>
+                            <option value="Himachal Pradesh">Himachal Pradesh</option>
+                            <option value="Jharkhand">Jharkhand</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Kerala">Kerala</option>
+                            <option value="Madhya Pradesh">Madhya Pradesh</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Manipur">Manipur</option>
+                            <option value="Meghalaya">Meghalaya</option>
+                            <option value="Mizoram">Mizoram</option>
+                            <option value="Nagaland">Nagaland</option>
+                            <option value="Odisha">Odisha</option>
+                            <option value="Punjab">Punjab</option>
+                            <option value="Rajasthan">Rajasthan</option>
+                            <option value="Sikkim">Sikkim</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Tripura">Tripura</option>
+                            <option value="Uttar Pradesh">Uttar Pradesh</option>
+                            <option value="Uttarakhand">Uttarakhand</option>
+                            <option value="West Bengal">West Bengal</option>
+                        </select>
+                    </div>
+
+                    <div class="d-flex gap-2 my-2 my-lg-0">
+                        <button class="btn btn-outline-dark" type="button">
+                            Login
+                        </button>
+
+                        <button class="btn signup-btn" type="button">
+                            Sign Up
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Food Request Form -->
+    <div class="container bg-light rounded-2 px-4 pt-3 form-container">
+
+        <h1 class="fs-3 fw-bold pt-3 pb-1">
+            Request Food Access
+        </h1>
+
+        <p>
+            Provide accurate details to help local food banks, NGOs and
+            volunteers deliver food support quickly.
+        </p>
+
+        <form id="foodForm">
+
+            <!-- Type of Food Support -->
+            <div class="row">
+
+                <h4 class="section-heading mb-3">
+                    Type of Food Support Needed
+                </h4>
+
+                <div class="col-12 col-sm-6 col-lg-3 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio"
+                            name="foodSupport" id="food1" value="cooked" required>
+
+                        <label class="form-check-label" for="food1">
+                            Cooked Food / Meals
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio"
+                            name="foodSupport" id="food2" value="groceries">
+
+                        <label class="form-check-label" for="food2">
+                            Groceries / Dry Ration Kit
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio"
+                            name="foodSupport" id="food3" value="foodbank">
+
+                        <label class="form-check-label" for="food3">
+                            Food Bank Supply
+                            <small class="d-block text-muted">
+                                Bulk community feeding
+                            </small>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 pb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio"
+                            name="foodSupport" id="food4" value="excess">
+
+                        <label class="form-check-label" for="food4">
+                            Excess Food Collection
+                            <small class="d-block text-muted">
+                                From events, marriages, restaurants
+                            </small>
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row mt-3">
+
+                <!-- Number of Persons -->
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Number of Persons in Need
+                    </label>
+
+                    <select class="form-select" name="persons" required>
+                        <option value="">Select number of persons</option>
+                        <option value="1">1 person</option>
+                        <option value="2">2 persons</option>
+                        <option value="3-5">3 - 5 persons</option>
+                        <option value="6-8">6 - 8 persons</option>
+                        <option value="9+">9 persons or above</option>
+                    </select>
+                </div>
+
+                <!-- Type of Meals -->
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Type of Meals
+                    </label>
+
+                    <select class="form-select" name="mealType" required>
+                        <option value="">Select meal type</option>
+                        <option value="Breakfast">Breakfast</option>
+                        <option value="Lunch">Lunch</option>
+                        <option value="Dinner">Dinner</option>
+                    </select>
+                </div>
+
+                <!-- Required Date -->
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Required Date
+                    </label>
+
+                    <input type="date" class="form-control"
+                        name="date" id="date" required>
+                </div>
+
+                <!-- Urgency -->
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Urgency of Meals
+                    </label>
+
+                    <select class="form-select" name="urgency" required>
+                        <option value="">Select urgency</option>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+
+                <!-- Location -->
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Location
+                    </label>
+
+                    <div class="input-group">
+                        <input type="text" class="form-control"
+                            id="location" name="location"
+                            placeholder="Enter your location" required>
+
+                        <button class="btn text-white fw-bold"
+                            type="button" id="getLocation"
+                            style="background-color:#ee760c;">
+
+                            <i class="fa-solid fa-location-dot"></i>
+                            Get Location
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Optional Photo -->
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Supporting Photo
+                    </label>
+
+                    <input type="file" class="form-control"
+                        name="photo" id="photo"
+                        accept="image/png, image/jpeg, image/jpg">
+                    <small class="text-muted">
+                        Upload only with the person's consent.
+                    </small>
+                </div>
+                <div class="alert alert-warning">
+                    <strong>Note:</strong> Photos for identification purpose
+                </div>
+
+                <!-- Submit -->
+                <div class="col-12 pb-4 text-center">
+                    <button class="btn text-white fw-bold px-4"
+                        style="background-color:#ee760c;"
+                        type="submit">
+                        Submit Request
+                    </button>
+                </div>
+
+            </div>
+        </form>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+    
+
+</body>
+</html>

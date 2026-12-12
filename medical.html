@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Medical Assistance | NKare Connect</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <style>
+        body {
+            background-color: bisque;
+        }
+
+        .form-container {
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .section-heading {
+            color: #ee760c;
+        }
+
+        .signup-btn,
+        .submit-btn {
+            background-color: #ee760c;
+            color: white;
+        }
+
+        .signup-btn:hover,
+        .submit-btn:hover {
+            background-color: #d96508;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <i class="fs-1 fa-solid fa-hand-holding-heart"></i>
+
+                <div>
+                    <span class="fs-2 fw-bold">NKare</span>
+                    <span class="fs-2 fw-bold" style="color:#ee760c;">Connect</span>
+
+                    <p class="mb-0" style="font-size:12px;">
+                        See a Need, Connect Help, Change a Life
+                    </p>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <div class="ms-lg-auto d-lg-flex align-items-lg-center gap-3">
+
+                    <ul class="navbar-nav gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">How it Works</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">NGOs</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Volunteer</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Impact</a>
+                        </li>
+                    </ul>
+
+                    <div class="my-2 my-lg-0">
+                        <select class="form-select">
+                            <option value="Andhra Pradesh">Andhra Pradesh</option>
+                            <option value="Telangana">Telangana</option>
+                            <option value="Karnataka">Karnataka</option>
+                            <option value="Tamil Nadu">Tamil Nadu</option>
+                            <option value="Maharashtra">Maharashtra</option>
+                            <option value="Kerala">Kerala</option>
+                        </select>
+                    </div>
+
+                    <div class="d-flex gap-2 my-2 my-lg-0">
+                        <button class="btn btn-outline-dark" type="button">
+                            Login
+                        </button>
+
+                        <button class="btn signup-btn" type="button">
+                            Sign Up
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Medical Assistance Form -->
+    <div class="container bg-light rounded-3 px-4 pt-3 pb-4 form-container">
+
+        <h1 class="fs-3 fw-bold pt-3 pb-1">
+            Request Medical Assistance
+        </h1>
+
+        <p class="text-muted">
+            Connect individuals in need with healthcare facilities,
+            medical professionals and support organizations.
+        </p>
+
+        <form>
+
+            <!-- Patient Details -->
+            <h4 class="section-heading mt-4 mb-3">
+                1. Patient Details
+            </h4>
+
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Patient Name
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="patientName" placeholder="Enter patient name"
+                        required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Age
+                    </label>
+
+                    <input type="number" class="form-control"
+                        name="age" min="0" max="120"
+                        placeholder="Enter age" required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Gender
+                    </label>
+
+                    <select class="form-select" name="gender" required>
+                        <option value="">Select gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                        <option>Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Contact Number
+                    </label>
+
+                    <input type="tel" class="form-control"
+                        name="contact" placeholder="Enter contact number"
+                        required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Number of Patients
+                    </label>
+
+                    <input type="number" class="form-control"
+                        name="patients" min="1"
+                        placeholder="Enter number of patients">
+                </div>
+
+            </div>
+
+            <!-- Medical Requirements -->
+            <h4 class="section-heading mt-4 mb-3">
+                2. Medical Requirements
+            </h4>
+
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Type of Medical Assistance
+                    </label>
+
+                    <select class="form-select" name="medicalType" required>
+                        <option value="">Select assistance</option>
+                        <option>Doctor Consultation</option>
+                        <option>Hospital Treatment</option>
+                        <option>Diagnostic Tests</option>
+                        <option>Surgery Assistance</option>
+                        <option>Pregnancy / Maternity Care</option>
+                        <option>Disability-related Healthcare</option>
+                        <option>Other Medical Support</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Medical Condition
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="condition"
+                        placeholder="Enter medical condition">
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Urgency Level
+                    </label>
+
+                    <select class="form-select" name="urgency" required>
+                        <option value="">Select urgency</option>
+                        <option>Routine</option>
+                        <option>Urgent</option>
+                        <option>Emergency</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Preferred Healthcare Facility
+                    </label>
+
+                    <select class="form-select" name="facility">
+                        <option value="">Select facility</option>
+                        <option>Government Hospital</option>
+                        <option>Private Hospital</option>
+                        <option>Primary Health Centre</option>
+                        <option>Community Health Centre</option>
+                        <option>Any Available Facility</option>
+                    </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Required Date
+                    </label>
+
+                    <input type="date" class="form-control"
+                        name="requiredDate">
+                </div>
+
+            </div>
+
+            <!-- Location Details -->
+            <h4 class="section-heading mt-4 mb-3">
+                3. Location Details
+            </h4>
+
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        State
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="state" placeholder="Enter state" required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        District / City
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="city" placeholder="Enter district or city"
+                        required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 pb-3">
+                    <label class="form-label fw-semibold">
+                        Nearby Landmark
+                    </label>
+
+                    <input type="text" class="form-control"
+                        name="landmark" placeholder="Enter nearby landmark">
+                </div>
+
+
+            </div>
+
+            <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox"
+                    name="consent" id="consent" required>
+
+                <label class="form-check-label" for="consent">
+                    I confirm that the information provided is accurate
+                    and consent to its use for medical assistance.
+                </label>
+            </div>
+
+            <div class="alert alert-warning">
+                <strong>Important:</strong>
+                If this is a medical emergency, contact emergency services
+                or visit the nearest hospital immediately.
+                Do not wait for a response from NKare Connect.
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn submit-btn fw-bold px-4">
+                    Submit Request
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
